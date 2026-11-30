@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL | My Favorite Languages</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="sql-page">
+<header>
+  <a class="brand" href="index.html">Java &amp; SQL</a>
+  <nav><a href="index.html">Home</a><a href="lang1.html">Java</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <h1>SQL</h1>
+      <p class="lead">Describe the data you want. The database works out how to get it.</p>
+    </div>
+    <img src="sql.svg" alt="Database cylinder beside a table of rows">
+  </div>
+  <h2>Why I like it</h2>
+  <ul>
+    <li><strong>Declarative style</strong> means you state what you want, not how to loop through it.</li>
+    <li><strong>Joins</strong> combine related tables in a single query.</li>
+    <li><strong>Standardized</strong> core syntax works across MySQL, PostgreSQL, SQL Server, and more.</li>
+    <li><strong>Constraints</strong> keep data consistent and trustworthy.</li>
+  </ul>
+  <h2>A small example</h2>
+  <p>Given this <code>pets</code> table:</p>
+  <table>
+    <tr><th>name</th><th>species</th><th>age</th></tr>
+    <tr><td>Biscuit</td><td>dog</td><td>4</td></tr>
+    <tr><td>Pickles</td><td>cat</td><td>7</td></tr>
+    <tr><td>Mochi</td><td>dog</td><td>2</td></tr>
+  </table>
+  <p>This query finds the dogs, youngest first:</p>
+  <pre><code>SELECT name, age
+FROM pets
+WHERE species = 'dog'
+ORDER BY age ASC;</code></pre>
+  <h2>Where it is used</h2>
+  <p>Almost every application that stores records uses SQL, from online stores to hospital systems to analytics dashboards. Java programs often talk to a database through JDBC, which is where my two favorites meet.</p>
+  <a class="back" href="index.html">Back to home</a>
+  <a class="back" href="lang1.html">Previous: Java</a>
+</main>
+<footer>A static practice site. All names are made up.</footer>
+</body>
+</html>

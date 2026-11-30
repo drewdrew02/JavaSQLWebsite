@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Steaming coffee cup beside a code bracket">
+<rect width="400" height="300" fill="#fbe9d6"/>
+<path d="M120 20c-20 25 20 35 0 60M170 10c-20 30 20 40 0 70M220 20c-20 25 20 35 0 60" fill="none" stroke="#d9731a" stroke-width="8" stroke-linecap="round"/>
+<path d="M85 110h190v70c0 45-35 80-95 80s-95-35-95-80z" fill="#d9731a"/>
+<path d="M275 130h25c30 0 30 55 0 55h-30" fill="none" stroke="#d9731a" stroke-width="14"/>
+<rect x="60" y="272" width="240" height="14" rx="7" fill="#1b2a41"/>
+<text x="180" y="205" text-anchor="middle" font-family="Consolas,monospace" font-size="60" font-weight="700" fill="#fbe9d6">{ }</text>
+</svg>

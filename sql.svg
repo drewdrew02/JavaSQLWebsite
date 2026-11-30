@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Database cylinder next to a table of rows">
+<rect width="400" height="300" fill="#d9eeee"/>
+<path d="M40 70v140c0 22 40 38 80 38s80-16 80-38V70z" fill="#0f7d80"/>
+<ellipse cx="120" cy="70" rx="80" ry="28" fill="#17a2a5"/>
+<path d="M40 120c0 22 40 38 80 38s80-16 80-38M40 165c0 22 40 38 80 38s80-16 80-38" fill="none" stroke="#d9eeee" stroke-width="4"/>
+<g stroke="#1b2a41" stroke-width="3" fill="#fff"><rect x="230" y="70" width="130" height="30" fill="#1b2a41"/><rect x="230" y="100" width="130" height="30"/><rect x="230" y="130" width="130" height="30"/><rect x="230" y="160" width="130" height="30"/><rect x="230" y="190" width="130" height="30"/><path d="M295 70v150"/></g>
+</svg>

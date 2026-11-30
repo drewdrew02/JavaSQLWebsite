@@ -1,0 +1,33 @@
+:root{--ink:#1b2a41;--paper:#f6f8fb;--line:#cfd8e3;--java:#d9731a;--sql:#0f7d80;--muted:#4b5b70}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.1rem/1.65 Georgia,"Iowan Old Style",serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+header,main,footer{max-width:68rem;margin:0 auto;padding:1.25rem 1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;border-bottom:2px solid var(--ink)}
+.brand{font:700 1.2rem "Trebuchet MS",Verdana,sans-serif;text-decoration:none}
+nav a{font:1rem "Trebuchet MS",Verdana,sans-serif;margin-left:1.25rem}
+h1,h2,h3{font-family:"Trebuchet MS",Verdana,sans-serif;line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:.4em 0}
+h2{font-size:1.6rem;margin-top:2.2rem}
+p,li{max-width:42rem}
+.lead{font-size:1.3rem;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:2rem 0}
+.panel{display:block;text-decoration:none;border:2px solid var(--ink);padding:1.5rem;background:#fff}
+.panel img{width:100%;height:auto;display:block;margin-bottom:1rem}
+.panel h2{margin:.2rem 0}
+.panel:hover h2{text-decoration:underline}
+.panel.java{border-top:10px solid var(--java)}
+.panel.sql{border-top:10px solid var(--sql)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;padding:1.5rem 0}
+.hero img{width:100%;height:auto}
+.java-page h1{color:var(--java)}
+.sql-page h1{color:var(--sql)}
+pre{background:var(--ink);color:#eef3f8;padding:1.1rem;overflow-x:auto;font:.95rem/1.5 Consolas,Menlo,monospace;border-left:8px solid var(--java)}
+.sql-page pre{border-left-color:var(--sql)}
+table{border-collapse:collapse;margin:1rem 0;font:1rem "Trebuchet MS",Verdana,sans-serif}
+th,td{border:1px solid var(--line);padding:.45rem .9rem;text-align:left}
+th{background:var(--sql);color:#fff}
+.back{display:inline-block;margin:2rem 1.5rem 0 0;font:1rem "Trebuchet MS",Verdana,sans-serif}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:.95rem;margin-top:2rem}
+@media(max-width:700px){.split,.hero{grid-template-columns:1fr}}
